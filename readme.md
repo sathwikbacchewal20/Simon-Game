@@ -9,14 +9,23 @@ The project features a clean gaming interface, animated effects, player name reg
 ## ✨ Features
 
 - 🎮 Interactive Simon Says gameplay
+- --
 - 👤 Player name input before starting the game
+- ---
 - 📈 Progressive difficulty with increasing levels
+- ---
 - 🏆 High score tracking using Local Storage
+- --
 - ⭐ Current score display
+- --
 - 🎨 Modern gaming-inspired UI with animated background
+- --
 - ✨ Smooth button animations and visual feedback
+- --
 - 🔄 Restart game functionality
-- 📱 Responsive design for desktop and mobile devices
+- --
+- 📱 Responsive design for desktop and mobile devices.
+- --
 - 💻 Built entirely with vanilla HTML, CSS, and JavaScript
 
 ---
